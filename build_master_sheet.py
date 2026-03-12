@@ -26,6 +26,7 @@ Rules:
   • Section divider rows ("Active Members", "New Members", "Inactive Members") are used to
     assign status to rows below them, then removed from data.
 """
+# Still working on Git
 
 import re
 from pathlib import Path
